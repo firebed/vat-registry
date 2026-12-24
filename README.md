@@ -167,6 +167,7 @@ Firebed\VatRegistry\VatEntity {
   +streetNumber: "86"
   +postcode: "10559"
   +city: "ΑΘΗΝΑ"
+  +address: "ΑΙΟΛΟΥ 86        10559 - ΑΘΗΝΑ"
   +registrationDate: null
   +stopDate: null
   +normalVat: null
@@ -175,6 +176,8 @@ Firebed\VatRegistry\VatEntity {
 ```
 
 If the VAT number is not valid, the service returns `null`.
+
+The `street`, `streetNumber`, `postcode` and `city` are split from the address assuming the Greek format, so they may be wrong for other countries. The complete address, as returned by VIES, is available in `$entity->address`.
 
 ## Timeouts
 

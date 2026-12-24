@@ -75,6 +75,11 @@ class VatEntity
     public ?string $city = null;
 
     /**
+     * @var ?string Ολόκληρη η διεύθυνση, όπως την επιστρέφει το VIES (μόνο VIES)
+     */
+    public ?string $address = null;
+
+    /**
      * @var ?string Ημερομηνία Έναρξης Επιχείρησης yyyy-mm-dd
      */
     public ?string $registrationDate = null;

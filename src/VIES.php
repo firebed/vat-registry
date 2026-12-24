@@ -74,6 +74,7 @@ class VIES
         $vat->vatNumber = $response->vatNumber;
         $vat->valid = $response->valid;
         $vat->legalName = $response->name;
+        $vat->address = $this->trim($response->address);
 
         $address = $this->trim($this->beforeLast($response->address, ' - '));
         $street = $this->trim($this->beforeLast($address, ' '));
